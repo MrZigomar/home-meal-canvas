@@ -114,11 +114,11 @@ const PricingSection = () => {
                 key={option.name}
                 className="rounded-lg p-6 bg-card border border-border flex items-start gap-5"
               >
-                <div className="shrink-0 text-right">
-                  <span className="font-display text-3xl font-bold text-primary">
+                <div className="shrink-0 whitespace-nowrap">
+                  <span className="font-display text-2xl font-bold text-primary">
                     {option.price}
                   </span>
-                  <span className="block font-body text-xs text-muted-foreground">
+                  <span className="font-body text-sm text-muted-foreground ml-1">
                     {option.suffix}
                   </span>
                 </div>
