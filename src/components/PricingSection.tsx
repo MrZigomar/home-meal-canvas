@@ -34,7 +34,7 @@ export const planOptions = [
   },
   {
     name: "Plus de 4 portions",
-    price: "+20",
+    price: "20",
     suffix: "€",
     desc: "Forfait appliqué lorsque vous souhaitez plus de 4 portions par plat.",
   },
