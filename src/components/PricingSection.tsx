@@ -25,6 +25,21 @@ const plans = [
   },
 ];
 
+export const planOptions = [
+  {
+    name: "Forfait courses",
+    price: "50",
+    suffix: "€ + débours",
+    desc: "Je sélectionne et achète les ingrédients de vos menus. Éligible au crédit d'impôt, les débours (prix des denrées) sont facturés en sus.",
+  },
+  {
+    name: "Plus de 4 portions",
+    price: "+20",
+    suffix: "€",
+    desc: "Forfait appliqué lorsque vous souhaitez plus de 4 portions par plat.",
+  },
+];
+
 const PricingSection = () => {
   return (
     <section id="tarifs" className="py-24 px-6">
@@ -70,7 +85,7 @@ const PricingSection = () => {
                 ))}
               </ul>
               <a
-                href="https://miamissimo.app/annuaire/julien-poivre-sel"
+                href="https://forms.gle/Q3fgtHx1hjQD2bLN8"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => sendCapiEvent("Lead")}
@@ -84,6 +99,41 @@ const PricingSection = () => {
               </a>
             </div>
           ))}
+        </div>
+
+        <div className="mt-16">
+          <p className="text-center text-sm tracking-[0.3em] uppercase text-accent mb-3 font-body">
+            En supplément
+          </p>
+          <h3 className="text-center font-display text-2xl md:text-3xl font-semibold text-foreground mb-8">
+            Les options
+          </h3>
+          <div className="grid md:grid-cols-2 gap-6">
+            {planOptions.map((option) => (
+              <div
+                key={option.name}
+                className="rounded-lg p-6 bg-card border border-border flex items-start gap-5"
+              >
+                <div className="shrink-0 text-right">
+                  <span className="font-display text-3xl font-bold text-primary">
+                    {option.price}
+                  </span>
+                  <span className="block font-body text-xs text-muted-foreground">
+                    {option.suffix}
+                  </span>
+                </div>
+                <div className="border-l border-border pl-5">
+                  <h4 className="font-display text-xl font-semibold text-foreground">
+                    {option.name}
+                  </h4>
+                  <p className="font-body text-sm text-muted-foreground mt-1">{option.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+          <p className="text-center font-body text-xs text-muted-foreground mt-6">
+            Options facturées en supplément de la session de batchcooking.
+          </p>
         </div>
       </div>
     </section>
