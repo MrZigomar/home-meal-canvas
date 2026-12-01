@@ -10,16 +10,16 @@ const plans = [
     popular: false,
   },
   {
-    name: "Mensuelle",
-    price: "120",
-    desc: "Le plus populaire",
-    features: ["4 sessions programmées en avance", "5 repas pour 2 à 4 personnes", "Menu au choix", "Rangement cuisine"],
+    name: "Gain de temps",
+    price: "130",
+    desc: "Pour alléger sa semaine",
+    features: ["3 repas pour 2 à 4 personnes", "Menu au choix", "Rangement cuisine"],
     popular: true,
   },
   {
-    name: "Hebdo",
-    price: "150",
-    desc: "Pour des sessions ponctuelles",
+    name: "Sérénité",
+    price: "180",
+    desc: "Pour bien remplir son frigo",
     features: ["5 repas pour 2 à 4 personnes", "Menu au choix", "Rangement cuisine"],
     popular: false,
   },
@@ -35,7 +35,7 @@ const PricingSection = () => {
             Mes formules
           </h2>
           <p className="font-body text-muted-foreground max-w-xl mx-auto text-lg">
-            Des formules adaptées à tous les besoins. Prix par session de batchcooking.
+            Des formules claires, adaptées à tous les besoins. Prix par session de batchcooking.
           </p>
         </div>
         <div className="grid md:grid-cols-3 gap-6">
